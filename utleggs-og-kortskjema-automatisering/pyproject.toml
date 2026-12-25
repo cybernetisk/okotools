@@ -4,7 +4,7 @@ version = "0"
 requires-python = ">=3.11"
 dependencies = [
   "pillow==13.0.0",
-  "pypdf==7.1.1",
+  "pypdf==7.2.0",
   "python-docx==1.2.0",
   "python-dotenv==1.2.4",
   "requests==2.34.2",
